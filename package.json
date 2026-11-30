@@ -1,0 +1,8 @@
+{
+  "name": "factory-scratch-check",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Scratch app for the factory-new-project-check card. Safe to delete.",
+  "scripts": { "test": "node --test" },
+  "dependencies": {}
+}
