@@ -6,7 +6,7 @@ One more line for the docs-only check.
 
 ## Tests
 
-Node 22 or newer is required. There is nothing to install.
+There is nothing to install. Run the tests with Node:
 
 ```sh
 node --test
