@@ -1,1 +1,1 @@
-export const hello = (name) => `hello ${name}`;
+export const hello = (name = 'world') => `hello ${name}`;
